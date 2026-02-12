@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Level 2 - CSS Styling</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+/* Changed background color using CSS */
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#120422,#2f0457,#430f77);
+    font-family:Arial, sans-serif;
+    color:white;
+}
+
+/* Improved card design */
+.card-custom{
+    background:rgba(255,255,255,0.08);
+    padding:70px;
+    border-radius:30px;
+    width:750px;
+    backdrop-filter:blur(20px);
+    box-shadow:0 20px 50px rgba(0,0,0,0.6);
+    text-align:center;
+    transition:0.4s ease;
+}
+
+/* Card hover subtle lift */
+.card-custom:hover{
+    transform:translateY(-8px);
+}
+
+/* Consistent badge */
+.badge-level{
+    background:#e83e8c;
+    padding:8px 20px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+/* Back button */
+.btn-back{
+    background:#3c096c;
+    border:none;
+    padding:12px 35px;
+    border-radius:50px;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn-back:hover{
+    background:#240046;
+    transform:scale(1.08);
+}
+
+/* Next button with strong hover effect */
+.btn-next{
+    background:#3ddc97;
+    border:none;
+    padding:12px 35px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:all 0.4s ease;
+}
+
+/* Required hover effect */
+.btn-next:hover{
+    transform:scale(1.18);
+    padding:14px 50px;
+    background:white;
+    color:#5a189a;
+    box-shadow:0 0 20px #3ddc97;
+}
+</style>
+</head>
+<body>
+
+<div class="card-custom">
+    <span class="badge badge-level">Level 2</span>
+
+    <h1 class="mt-4">CSS Styling Applied</h1>
+    <p class="mt-3">
+        The background is styled using CSS, the card has rounded corners and shadow,
+        and the button expands with a hover animation.
+    </p>
+
+    <div class="mt-4">
+        <button class="btn btn-back me-3" onclick="location.href='level1.html'">
+            Back
+        </button>
+
+        <button class="btn btn-next" onclick="location.href='level3.html'">
+            Next Level →
+        </button>
+    </div>
+</div>
+
+</body>
+</html>

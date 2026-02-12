@@ -1,0 +1,137 @@
+Activity Title: Web Development Mini-Quest (Levels 1–6)
+Objective
+At the end of this activity, students should be able to:
+
+Create basic web pages using HTML
+Apply layout and components using Bootstrap
+Style elements using CSS
+Implement basic interactivity using JavaScript, including:
+DOM manipulation
+Event handling
+Variables and counters
+Conditional statements (if / else)
+Submission Requirements
+Students must submit six (6) screenshots, one for each level, clearly showing the required output.
+
+Screenshots to Submit:
+Level 1: HTML and Bootstrap layout
+Level 2: CSS styling applied
+Level 3: “Level Up” functionality working
+Level 4: Successful form validation message
+Level 5: Counter value changing
+Level 6: Conditional result message displayed
+⚠️ Screenshots must clearly show the browser output. Blurry or incomplete screenshots may not be accepted.
+
+Folder and File Setup
+Create a main project folder named:
+ 
+WebDevMiniQuest
+ 
+Inside the folder, create six (6) HTML files with the following exact filenames:
+ 
+level1.html
+level2.html
+level3.html
+level4.html
+level5.html
+level6.html
+Navigation Requirements (Important)
+Each HTML file must include navigation buttons:
+
+Back button
+Navigates to the previous level file
+Next Level button
+Navigates to the next level file
+Notes:
+Level 1 may have the Back button disabled or hidden.
+Level 6 may have the Next Level button return to Level 1 or remain on Level 6.
+
+
+
+
+Level Requirements
+LEVEL 1 — HTML and Bootstrap Layout
+Requirements:
+
+Include Bootstrap CDN
+Create a centered Bootstrap card
+Display:
+Page title
+Short description
+Badge labeled “Level 1”
+Add a Next Level button that links to level2.html
+Screenshot 1 Requirement:
+
+The Bootstrap card layout is clearly visible.
+
+
+
+LEVEL 2 — CSS Styling
+Requirements:
+
+Change the background color using CSS
+Improve the card design (e.g., rounded corners or shadow)
+Add a hover effect to at least one button
+Screenshot 2 Requirement:
+
+Visual styling changes are clearly noticeable.
+
+
+
+LEVEL 3 — JavaScript DOM Manipulation and Events
+Requirements:
+
+Add a Level Up button
+Clicking the button:
+Increases the level number displayed on the page
+Updates the badge (Level 1 → Level 2 → Level 3…)
+Updates a message showing the current level
+Screenshot 3 Requirement:
+
+The badge and message reflect an increased level after clicking the button.
+
+
+
+LEVEL 4 — Form Input and Validation
+Requirements:
+
+Create a form with:
+Text input labeled Hero Name
+Submit button
+Validation rules:
+If the input is empty → display an error message (red text)
+If the input has a value → display a success message (green text):
+“Welcome, NAME!”
+Screenshot 4 Requirement:
+
+A successful validation message with the entered name is displayed.
+
+
+
+LEVEL 5 — Variables and Counter
+Requirements:
+
+Display a counter starting at:
+ 
+Coins: 0
+Add:
++1 button to increase the value
+−1 button to decrease the value
+The counter must not go below 0
+Screenshot 5 Requirement:
+
+The coin value has changed from its initial value.
+
+
+
+LEVEL 6 — Conditional Statements (if / else)
+Requirements:
+
+Create three (3) choice buttons
+Only one button must display a success message
+The other buttons must display a “try again” message
+Use JavaScript if / else statements
+Screenshot 6 Requirement:
+
+A result message is shown after selecting a choice.
+
